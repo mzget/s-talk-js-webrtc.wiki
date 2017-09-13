@@ -1,6 +1,4 @@
-Welcome to the s-talk-js-webrtc wiki!
-
-# s-talk-js-webrtc
+### Welcome to the s-talk-js-webrtc wiki!
 
 Universal javascript WebRTC interface implementation.
 
